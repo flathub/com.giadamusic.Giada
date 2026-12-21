@@ -106,8 +106,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/monocasual/giada/releases/download/1.6.0/giada-1.6.0-src.tar.gz",
-                    "sha256": "2d6680d8430da7b73387eafc6e758fd47b6dc90e356d9a76034b0b41df7b75ec",
+                    "url": "https://github.com/monocasual/giada/releases/download/1.6.1/giada-1.6.1-src.tar.gz",
+                    "sha256": "4ffd216b219967bff3f777839336e8f89a9999d334a26424021784dca41f00c5",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/monocasual/giada/releases/latest",
@@ -119,8 +119,7 @@
                     "type": "patch",
                     "paths": [
                         "patches/giada-fs.patch",
-                        "patches/giada-path.patch",
-                        "patches/giada-fmt.patch"
+                        "patches/giada-path.patch"
                     ]
                 },
                 {
